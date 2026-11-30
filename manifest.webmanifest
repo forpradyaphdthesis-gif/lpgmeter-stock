@@ -1,0 +1,9 @@
+{
+  "name": "ระบบเบิกจ่ายพัสดุ ผมต.",
+  "short_name": "พัสดุ ผมต.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f3f8",
+  "theme_color": "#5b2c83",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
